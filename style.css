@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101812;
+    color: #F1F0E8;
+}
+
+
+header {
+    background-color: #18251C;
+    padding: 22px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav h2 {
+    letter-spacing: 3px;
+    color: #B5C99A;
+}
+
+nav a {
+    text-decoration: none;
+    color: #F1F0E8;
+}
+
+nav a:hover {
+    color: #B5C99A;
+}
+
+.inicio {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+}
+
+.contenido {
+    max-width: 550px;
+}
+
+.contenido h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.contenido p {
+    line-height: 1.7px;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #829B65;
+    color: #101812;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.boton:hover {
+    background-color: #A9C48A;
+}
+
+.especies {
+    padding: 80px 8%;
+}
+
+.titulo-seccion {
+    margin-bottom: 40px;
+}
+
+.titulo-seccion p {
+    color: #A9C48A;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.titulo-seccion h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.titulo-seccion span {
+    color: #A9ACA5;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    background-color: #1B281F;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+}
+
+.informacion {
+    padding: 22px;
+}
+
+.informacion span {
+    color: #A9C48A;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.informacion h3 {
+    font-size: 21px;
+    margin: 13px 0;
+}
+
+.informacion {
+    color: #A9ACA5;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.informacion a {
+    color: #B5C99A;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenido h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 550px){
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.periodos {
+    padding: 80px 8%;
+    background-color: #18251C;
+}
+
+.periodos-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.periodo {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 30px;
+    background-color: #223126;
+    border-left: 4px solid #829B65;
+    border-radius: 5px;
+}
+
+.periodo-numero {
+    font-size: 35px;
+    font-weight: bold;
+    color: #829B65;
+}
+
+.periodo span {
+    color: #A9C48A;
+    font-size: 13px;
+}
+
+.periodo h3 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.periodo p {
+    color: #A9ACA5;
+    line-height: 1.7;
+    max-width: 700px;
+}
+
+.periodo:hover {
+    background-color: #293B2D;
+}
+
+.descubrimientos {
+    padding: 80px 8%;
+    background-color: #18251C;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.descubrimientos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.descubrimiento {
+    background-color: #223126;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.descubrimiento:hover {
+    transform: translateY(-7px);
+}
+
+.descubrimiento img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.desc-info {
+    padding: 22px;
+}
+
+.desc-info span {
+    color: #A9C48A;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.desc-info h3 {
+    color: #B5C99A;
+    font-size: 21px;
+    margin: 13px 0;
+}
+
+.desc-info p {
+    color: #A9ACA5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px){
+    .descubrimientos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .descubrimientos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 26px;
+    }
+}

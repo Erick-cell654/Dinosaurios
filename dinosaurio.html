@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinosaurio</title>
+    <link rel="stylesheet" href="dinosaurio.css">
+    <script src="dinosaurio.js" defer></script>
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo">MUNDO PREHISTÓRICO</a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="index.html#especies">Especies</a>
+            <a href="index.html#periodos">Períodos</a>
+            <a href="index.html#descubrimientos">Descubrimientos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="portada-dinosaurio">
+            <img id="imagen-principal" src="" alt="">
+            <div class="portada-texto">
+                <p id="grupo-dinosaurio"></p>
+                <h1 id="nombre-principal"></h1>
+                <span id="nombre-comun"></span>
+            </div>
+        </section>
+
+        <section class="contenido-dinosaurio">
+            <div class="introduccion">
+                <h2>Conociendo a esta especie</h2>
+                <p id="descripcion"></p>
+            </div>
+
+            <div class="datos-dinosaurio">
+                <h2>Ficha del dinosaurio</h2>
+                <div class="datos-grid">
+
+                    <div class="dato">
+                        <span>Nombre científico</span>
+                        <p id="nombre-cientifico"></p>
+                    </div>
+
+                    <div class="dato">
+                        <span>Período</span>
+                        <p id="periodo"></p>
+                    </div>
+
+                    <div class="dato">
+                        <span>Antigüedad</span>
+                        <p id="antiguedad"></p>
+                    </div>
+
+                    <div class="dato">
+                        <span>Alimentación</span>
+                        <p id="alimentacion"></p>
+                    </div>
+
+                    <div class="dato">
+                        <span>Longitud</span>
+                        <p id="longitud"></p>
+                    </div>
+
+                    <div class="dato">
+                        <span>Ubicación</span>
+                        <p id="ubicacion"></p>
+                    </div>
+
+                    
+                </div>
+            </div>
+
+            <section class="carcateristicas">
+
+                <h2>Características principales</h2>
+
+                <div id="lista-caracteristicas"></div>
+            </section>
+
+            <a href="index.html#especies" class="volver">
+                Volver a las especies
+            </a>
+        </section>
+    </main>
+
+    
+
+    
+</body>
+</html>

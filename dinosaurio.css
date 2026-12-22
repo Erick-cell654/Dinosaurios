@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101812;
+    color: #B5C99A;
+}
+
+.encabezado {
+    background-color: #18251C;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: #B5C99A;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #F1F0E8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #B5C99A;
+}
+
+.portada-dinosaurio {
+
+}
