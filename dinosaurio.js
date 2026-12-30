@@ -285,6 +285,114 @@ const dinosaurios = {
         comportamiento: `El Parasaurolophus era un dinosaurio herbívoro pacífico y altamente gregario que vivía y migraba en grandes manadas para protegerse mejor de los depredadores de su entorno. Su rasgo conductual más fascinante radicaba en su larga cresta ósea hueca, la cual funcionaba como una gigantesca cámara de resonancia acústica que le permitía emitir sonidos graves y potentes —similares a los de un trombón— audibles a kilómetros de distancia para comunicarse con otros miembros de la manada, alertar sobre peligros o atraer pareja durante la época de apareamiento. Dado que carecía de cuernos o armadura física, dependía de su agudo sentido de la vista y del oído para detectar amenazas a tiempo, huyendo rápidamente sobre sus dos patas traseras cuando era perseguido por grandes carnívoros como el Gorgosaurus.`,
 
         descubrimiento: `Los primeros restos fósiles de Parasaurolophus fueron descubiertos en 1920 por una expedición de la Universidad de Toronto a lo largo del río Red Deer, cerca de Sand Creek, en la provincia de Alberta, Canadá, consistentes en un cráneo y un esqueleto parcial en excelente estado de conservación. Dos años más tarde, en 1922, el paleontólogo canadiense William Parks describió oficialmente el hallazgo y bautizó al dinosaurio como Parasaurolophus walkeri, nombre que significa "cercano al lagarto crestado de Walker" en honor a Sir Byron Edmund Walker, presidente del Museo Real de Ontario. Desde entonces, se han descubierto ejemplares de otras dos especies en Nuevo México y Utah, lo que ha permitido reconstruir mediante tomografías computarizadas el complejo laberinto de tubos internos de su cresta y simular con precisión los sonidos que emitía hace millones de años.`
+    },
+
+    "carnotaurus": {
+        nombre: "Carnotaurus",
+        comun: "Carnotauro",
+        grupo: "Saurisquios",
+        imagen: "Fondo/carno.png",
+
+        descripcion: "El Carnotaurus fue uno de los dinosaurios carnívoros más singulares y veloces que habitaron la Tierra durante el período Cretácico Superior, hace aproximadamente entre 72 y 69 millones de años, en lo que hoy es América del Sur. Es mundialmente reconocible por su cráneo corto y profundo rematado por dos prominentes cuernos sobre los ojos, así como por sus brazos extremadamente reducidos, aún más pequeños en proporción que los del Tyrannosaurus rex. Gracias a sus largas y musculosas patas traseras y a su constitución esbelta y aerodinámica, fue uno de los mayores depredadores corredores de su época, dominando los ecosistemas patagónicos del hemisferio sur.",
+        
+        clasificacion: {
+        "Dominio": "Eukarya",
+        "Reino": "Animalia",
+        "Filo": "Chordata",
+        "Subfilo": "Vertebrata",
+        "Clase": "Sauropsida",
+        "Clado": "Dinosauria",
+        "Orden": "Saurischia",
+        "Suborden": "Theropoda",
+        "Familia": "Abelisauridae",
+        "Subfamilia": "Carnotaurinae",
+        "Género": "Carnotaurus",
+        "Especie": "Carnotaurus sastrei"
+        },
+
+        fisicas: `El Carnotaurus era un dinosaurio carnívoro bípedo de constitución esbelta y aerodinámica, que alcanzaba entre 7,5 y 8 metros de largo, alrededor de 3 metros de altura hasta las caderas y un peso estimado de entre 1,3 y 2 toneladas. Su cráneo era inusualmente corto, alto y estrecho, coronado por dos gruesos cuernos cónicos que sobresalían por encima de sus ojos orientados hacia adelante y equipado con mandíbulas ligeras llenas de dientes largos y delgados diseñados para cortar carne. Poseía un cuello robusto y unos brazos extraordinariamente diminutos y vestigiales —con cuatro dedos inmóviles sin garras funcionales— que apenas sobresalían de su pecho. Sus patas traseras eran muy largas, delgadas y musculosas, adaptadas para alcanzar grandes velocidades en carrera, rematando su cuerpo en una cola larga y rígida dotada de potentes músculos caudofemorales que impulsaban sus zancadas, además de presentar una piel cubierta de escamas no superpuestas salpicadas de hileras de protuberancias cónicas.`,
+
+        comparacion: `Comparacion/carnoc.png`,
+
+        alimentacion: `El Carnotaurus era un depredador estrictamente carnívoro especializado en cazar presas de tamaño pequeño a mediano mediante persecuciones a alta velocidad. Aunque su mordida era relativamente débil en comparación con la de otros grandes terópodos como el Tyrannosaurus rex, su cráneo alto y reforzado estaba adaptado para soportar fuertes impactos verticales, utilizando su mandíbula superior como un hacha para golpear, desgarrar y desangrar a sus víctimas con sus dientes largos y afilados. Su dieta incluía principalmente dinosaurios herbívoros ágiles como el Gasparinisaura, además de crías o ejemplares jóvenes de grandes saurópodos titanosaurios como el Chubutisaurus, completando su alimentación con lagartos, tortugas y carroña cuando se presentaba la oportunidad.`,
+
+        habitat: `El Carnotaurus vivió a finales del período Cretácico, específicamente durante la edad Maastrichtiense (o entre finales del Campaniense y principios del Maastrichtiense), hace aproximadamente entre 72 y 69 millones de años. Sus restos fósiles se han encontrado exclusivamente en América del Sur, concretamente en la Formación La Colonia, en la provincia de Chubut, dentro de la Patagonia argentina. Su entorno consistía en amplias llanuras costeras, estuarios, deltas y zonas de mareas situadas cerca del antiguo océano Atlántico, con un clima cálido y estacional caracterizado por bosques abiertos de coníferas, palmeras y plantas con flores primitivas, donde compartía ecosistema con grandes saurópodos titanosaurios, dinosaurios herbívoros pequeños, tortugas acuáticas, cocodrilos y serpientes primitivas.`,
+
+        comportamiento: `El Carnotaurus era un depredador solitario, territorial y extraordinariamente rápido, considerado uno de los grandes terópodos corredores más veloces gracias a la potente musculatura de sus patas traseras y su cola, alcanzando velocidades estimadas de entre 48 y 56 kilómetros por hora en carreras cortas en línea recta. Aunque su cola rígida le restaba agilidad para realizar giros bruscos, su excelente visión binocular orientada hacia el frente le permitía calcular distancias con precisión al perseguir presas en campo abierto. Además, los paleontólogos sugieren que sus prominentes cuernos frontales no se utilizaban para derribar presas grandes, sino principalmente para exhibición visual, reconocimiento entre individuos o combates de empujones cabeza contra cabeza frente a rivales de su misma especie por territorio o pareja.`,
+
+        descubrimiento: `Los primeros y únicos restos fósiles conocidos de Carnotaurus fueron descubiertos en 1984 por una expedición liderada por el célebre paleontólogo argentino José Fernando Bonaparte en la estancia Pocho Sastre, cerca de Bajada Moreno, en la provincia de Chubut, Patagonia argentina. Un año más tarde, en 1985, el propio Bonaparte describió oficialmente el hallazgo y bautizó al dinosaurio como Carnotaurus sastrei, nombre que significa "toro carnívoro de Sastre", en referencia a sus dos distintivos cuernos frontales y en honor a Ángel Sastre, dueño de los terrenos donde se realizó la excavación. El ejemplar recuperado es uno de los esqueletos de terópodo más completos jamás hallados en el hemisferio sur, conservando casi toda su estructura ósea articulada y excepcionales impresiones fosilizadas de su piel escamosa en gran parte del cuerpo.`
+    },
+
+    "giganotosaurus": {
+        nombre: "Giganotosaurus",
+        comun: "Giganotosaurio",
+        grupo: "Saurisquios",
+        imagen: "Fondo/giga.png",
+
+        descripcion: "El Giganotosaurus fue uno de los dinosaurios carnívoros terrestres más grandes y temibles que habitaron la Tierra durante el período Cretácico Superior, hace aproximadamente entre 99 y 97 millones de años, en lo que hoy es América del Sur. Es mundialmente reconocible por su enorme tamaño —rivalizando e incluso superando en longitud al Tyrannosaurus rex—, su cráneo alargado y estrecho equipado con dientes aserrados en forma de cuchilla, y su constitución más ligera y ágil. Gracias a su imponente envergadura, su velocidad y su capacidad para cazar en un ecosistema poblado por los mayores saurópodos de la historia, fue el superdepredador indiscutible de la Patagonia prehistórica.",
+        
+        clasificacion: {
+        "Dominio": "Eukarya",
+        "Reino": "Animalia",
+        "Filo": "Chordata",
+        "Subfilo": "Vertebrata",
+        "Clase": "Sauropsida",
+        "Clado": "Dinosauria",
+        "Orden": "Saurischia",
+        "Suborden": "Theropoda",
+        "Familia": "Carcharodontosauridae",
+        "Subfamilia": "Giganotosaurinae",
+        "Género": "Giganotosaurus",
+        "Especie": "Giganotosaurus carolinii"
+        },
+
+        fisicas: `El Giganotosaurus era un dinosaurio carnívoro bípedo de proporciones colosales, que alcanzaba entre 12 y 13 metros de largo, alrededor de 3,5 a 4 metros de altura hasta las caderas y un peso estimado de entre 6 y 8 toneladas. Su cráneo era extraordinariamente largo y estrecho —superando los 1,6 metros de longitud—, con crestas rugosas sobre los ojos y mandíbulas armadas con dientes curvos, aplanados lateralmente y con bordes aserrados diseñados como cuchillas para rebanar carne. Poseía un cuello corto pero muy musculoso para impulsar su cabeza al atacar, un tronco profundo pero más esbelto que el del Tyrannosaurus rex, y brazos relativamente cortos y robustos terminados en tres dedos con afiladas garras. Sus patas traseras eran largas y fuertes, permitiéndole desplazarse con gran agilidad a pesar de su tamaño, mientras que su cola larga y musculosa actuaba como contrapeso para mantener el equilibrio durante la carrera y los giros rápidos.`,
+
+        comparacion: `Comparacion/gigac.png`,
+
+        alimentacion: `El Giganotosaurus era un superdepredador estrictamente carnívoro especializado en cazar grandes dinosaurios herbívoros dentro de su ecosistema. A diferencia del Tyrannosaurus rex, que contaba con una mordida trituradora de huesos, el Giganotosaurus poseía una fuerza de mordida menor pero compensaba esta diferencia utilizando sus dientes largos, aplanados y aserrados como verdaderos bisturíes para cortar carne, provocar hemorragias masivas y debilitar rápidamente a sus víctimas. Su dieta incluía principalmente grandes saurópodos titanosaurios —como ejemplares jóvenes o subadultos del colosal Argentinosaurus y del Andesaurus—, así como dinosaurios herbívoros de tamaño mediano como los iguanodontianos, complementando su alimentación con carroña cuando encontraba animales muertos.`,
+
+        habitat: `El Giganotosaurus vivió a principios del período Cretácico Superior, específicamente durante la edad Cenomaniense, hace aproximadamente entre 99 y 97 millones de años. Sus restos fósiles se han encontrado exclusivamente en América del Sur, concretamente en la Formación Candeleros, en la provincia de Neuquén, dentro de la Patagonia argentina. En aquella época, su entorno consistía en extensas llanuras aluviales atravesadas por sistemas fluviales trenzados y meandriformes, con zonas pantanosas, bosques de coníferas y araucarias, y un clima cálido con estaciones marcadas de lluvia y sequía, donde compartía ecosistema con los mayores dinosaurios herbívoros de la historia, como el Argentinosaurus y el Limaysaurus, además de otros terópodos carnívoros más pequeños como el Ekrixinatosaurus y el Buitreraptor.`,
+
+        comportamiento: `El Giganotosaurus era un superdepredador activo, ágil y territorial que probablemente cazaba de manera solitaria presas de tamaño pequeño a mediano, aunque el hallazgo de varios individuos de especies estrechamente emparentadas en un mismo yacimiento sugiere que en ocasiones podía cooperar en grupos temporales para abatir presas colosales como los grandes saurópodos titanosaurios. Gracias a sus largas patas traseras y a su cola musculosa utilizada como contrapeso, podía alcanzar velocidades estimadas de hasta 50 kilómetros por hora en carreras cortas para emboscar y perseguir a sus víctimas. Asimismo, contaba con un agudo sentido del olfato —evidenciado por el gran desarrollo de sus bulbos olfatorios— para rastrear presas a distancia o localizar carroña, mientras que sus ojos orientados ligeramente hacia los lados le proporcionaban un amplio campo visual para vigilar su territorio y detectar movimientos en las llanuras abiertas.`,
+
+        descubrimiento: `Los primeros restos fósiles de Giganotosaurus fueron descubiertos en julio de 1993 por el buscador de fósiles aficionado Rubén Darío Carolini en la Formación Candeleros, a unos 15 kilómetros al sur de la localidad de Villa El Chocón, en la provincia de Neuquén, Patagonia argentina. Dos años más tarde, en 1995, los paleontólogos argentinos Rodolfo Coria y Leonardo Salgado describieron oficialmente el hallazgo y bautizaron al dinosaurio como Giganotosaurus carolinii, nombre que significa "lagarto gigante del sur de Carolini" en homenaje a su descubridor. El esqueleto holotipo recuperado conservaba alrededor del 70 % de su estructura ósea —incluyendo gran parte del cráneo, la pelvis, las patas y la columna vertebral—, convirtiéndose en un hallazgo revolucionario al demostrar que existieron depredadores terrestres en el hemisferio sur capaces de rivalizar e incluso superar en longitud al famoso Tyrannosaurus rex.`
+    },
+
+    "allosaurus": {
+        nombre: "Allosaurus",
+        comun: "Alosaurio",
+        grupo: "Saurisquios",
+        imagen: "Fondo/allo.png",
+
+        descripcion: "El Carnotaurus fue uno de los dinosaurios carnívoros más singulares y veloces que habitaron la Tierra durante el período Cretácico Superior, hace aproximadamente entre 72 y 69 millones de años, en lo que hoy es América del Sur. Es mundialmente reconocible por su cráneo corto y profundo rematado por dos prominentes cuernos sobre los ojos, así como por sus brazos extremadamente reducidos, aún más pequeños en proporción que los del Tyrannosaurus rex. Gracias a sus largas y musculosas patas traseras y a su constitución esbelta y aerodinámica, fue uno de los mayores depredadores corredores de su época, dominando los ecosistemas patagónicos del hemisferio sur.",
+        
+        clasificacion: {
+        "Dominio": "Eukarya",
+        "Reino": "Animalia",
+        "Filo": "Chordata",
+        "Subfilo": "Vertebrata",
+        "Clase": "Sauropsida",
+        "Clado": "Dinosauria",
+        "Orden": "Saurischia",
+        "Suborden": "Theropoda",
+        "Familia": "Abelisauridae",
+        "Subfamilia": "Carnotaurinae",
+        "Género": "Carnotaurus",
+        "Especie": "Carnotaurus sastrei"
+        },
+
+        fisicas: `El Carnotaurus era un dinosaurio carnívoro bípedo de constitución esbelta y aerodinámica, que alcanzaba entre 7,5 y 8 metros de largo, alrededor de 3 metros de altura hasta las caderas y un peso estimado de entre 1,3 y 2 toneladas. Su cráneo era inusualmente corto, alto y estrecho, coronado por dos gruesos cuernos cónicos que sobresalían por encima de sus ojos orientados hacia adelante y equipado con mandíbulas ligeras llenas de dientes largos y delgados diseñados para cortar carne. Poseía un cuello robusto y unos brazos extraordinariamente diminutos y vestigiales —con cuatro dedos inmóviles sin garras funcionales— que apenas sobresalían de su pecho. Sus patas traseras eran muy largas, delgadas y musculosas, adaptadas para alcanzar grandes velocidades en carrera, rematando su cuerpo en una cola larga y rígida dotada de potentes músculos caudofemorales que impulsaban sus zancadas, además de presentar una piel cubierta de escamas no superpuestas salpicadas de hileras de protuberancias cónicas.`,
+
+        comparacion: `Comparacion/carnoc.png`,
+
+        alimentacion: `El Carnotaurus era un depredador estrictamente carnívoro especializado en cazar presas de tamaño pequeño a mediano mediante persecuciones a alta velocidad. Aunque su mordida era relativamente débil en comparación con la de otros grandes terópodos como el Tyrannosaurus rex, su cráneo alto y reforzado estaba adaptado para soportar fuertes impactos verticales, utilizando su mandíbula superior como un hacha para golpear, desgarrar y desangrar a sus víctimas con sus dientes largos y afilados. Su dieta incluía principalmente dinosaurios herbívoros ágiles como el Gasparinisaura, además de crías o ejemplares jóvenes de grandes saurópodos titanosaurios como el Chubutisaurus, completando su alimentación con lagartos, tortugas y carroña cuando se presentaba la oportunidad.`,
+
+        habitat: `El Carnotaurus vivió a finales del período Cretácico, específicamente durante la edad Maastrichtiense (o entre finales del Campaniense y principios del Maastrichtiense), hace aproximadamente entre 72 y 69 millones de años. Sus restos fósiles se han encontrado exclusivamente en América del Sur, concretamente en la Formación La Colonia, en la provincia de Chubut, dentro de la Patagonia argentina. Su entorno consistía en amplias llanuras costeras, estuarios, deltas y zonas de mareas situadas cerca del antiguo océano Atlántico, con un clima cálido y estacional caracterizado por bosques abiertos de coníferas, palmeras y plantas con flores primitivas, donde compartía ecosistema con grandes saurópodos titanosaurios, dinosaurios herbívoros pequeños, tortugas acuáticas, cocodrilos y serpientes primitivas.`,
+
+        comportamiento: `El Carnotaurus era un depredador solitario, territorial y extraordinariamente rápido, considerado uno de los grandes terópodos corredores más veloces gracias a la potente musculatura de sus patas traseras y su cola, alcanzando velocidades estimadas de entre 48 y 56 kilómetros por hora en carreras cortas en línea recta. Aunque su cola rígida le restaba agilidad para realizar giros bruscos, su excelente visión binocular orientada hacia el frente le permitía calcular distancias con precisión al perseguir presas en campo abierto. Además, los paleontólogos sugieren que sus prominentes cuernos frontales no se utilizaban para derribar presas grandes, sino principalmente para exhibición visual, reconocimiento entre individuos o combates de empujones cabeza contra cabeza frente a rivales de su misma especie por territorio o pareja.`,
+
+        descubrimiento: `Los primeros y únicos restos fósiles conocidos de Carnotaurus fueron descubiertos en 1984 por una expedición liderada por el célebre paleontólogo argentino José Fernando Bonaparte en la estancia Pocho Sastre, cerca de Bajada Moreno, en la provincia de Chubut, Patagonia argentina. Un año más tarde, en 1985, el propio Bonaparte describió oficialmente el hallazgo y bautizó al dinosaurio como Carnotaurus sastrei, nombre que significa "toro carnívoro de Sastre", en referencia a sus dos distintivos cuernos frontales y en honor a Ángel Sastre, dueño de los terrenos donde se realizó la excavación. El ejemplar recuperado es uno de los esqueletos de terópodo más completos jamás hallados en el hemisferio sur, conservando casi toda su estructura ósea articulada y excepcionales impresiones fosilizadas de su piel escamosa en gran parte del cuerpo.`
     }
 };
 
